@@ -1,0 +1,41 @@
+sl_no,gender,ssc_p,ssc_b,hsc_p,hsc_b,hsc_s,degree_p,degree_t,workex,etest_p,specialisation,mba_p,status,salary
+1,M,67.00,Others,91.00,Others,Commerce,58.00,Sci&Tech,No,55.0,CSE,58.80,Placed,270000.0
+2,M,79.33,Central,78.33,Others,Science,77.48,Sci&Tech,Yes,86.5,CSE(AIML),66.28,Placed,200000.0
+3,M,65.00,Central,68.00,Central,Arts,64.00,Comm&Mgmt,No,75.0,AIDS,57.80,Placed,250000.0
+4,M,56.00,Central,52.00,Central,Science,52.00,Sci&Tech,No,66.0,IOT,59.43,Not Placed,
+5,M,85.80,Central,73.60,Central,Commerce,73.30,Comm&Mgmt,No,96.8,CSE(DS),55.50,Placed,425000.0
+6,M,55.00,Others,49.80,Others,Science,67.25,Sci&Tech,Yes,55.0,CSE(CS),51.58,Not Placed,
+7,F,46.00,Others,49.20,Others,Commerce,79.00,Comm&Mgmt,No,74.28,CSE(AIML),53.29,Not Placed,
+8,M,82.00,Central,64.00,Central,Science,66.00,Sci&Tech,Yes,67.0,CSE,62.14,Placed,252000.0
+9,M,73.00,Central,79.00,Central,Commerce,72.00,Comm&Mgmt,No,91.34,AIDS,61.29,Placed,231000.0
+10,M,58.00,Central,70.00,Central,Commerce,61.00,Comm&Mgmt,No,54.0,IOT,52.21,Not Placed,
+11,M,58.00,Central,61.00,Central,Commerce,60.00,Comm&Mgmt,Yes,62.0,CSE(DS),60.85,Placed,260000.0
+12,M,69.60,Central,68.40,Central,Commerce,78.30,Comm&Mgmt,Yes,60.0,CSE(CS),63.70,Placed,250000.0
+13,F,47.00,Central,55.00,Others,Science,65.00,Comm&Mgmt,No,62.0,CSE(AIML),65.04,Not Placed,
+14,F,77.00,Central,87.00,Central,Commerce,59.00,Comm&Mgmt,No,68.0,CSE,68.63,Placed,218000.0
+15,M,62.00,Central,47.00,Central,Commerce,50.00,Comm&Mgmt,No,76.0,AIDS,54.96,Not Placed,
+16,F,65.00,Central,75.00,Central,Commerce,69.00,Comm&Mgmt,Yes,72.0,IOT,64.66,Placed,200000.0
+17,M,63.00,Central,66.20,Central,Commerce,65.60,Comm&Mgmt,Yes,60.0,CSE(DS),62.54,Placed,300000.0
+18,F,55.00,Central,67.00,Central,Commerce,64.00,Comm&Mgmt,No,60.0,CSE(CS),67.28,Not Placed,
+19,F,63.00,Central,66.00,Central,Commerce,64.00,Comm&Mgmt,No,68.0,CSE(AIML),64.08,Not Placed,
+20,M,60.00,Others,67.00,Others,Arts,70.00,Comm&Mgmt,Yes,50.48,CSE,77.89,Placed,236000.0
+21,M,62.00,Others,65.00,Others,Commerce,66.00,Comm&Mgmt,No,50.0,AIDS,56.70,Placed,265000.0
+22,F,79.00,Others,76.00,Others,Commerce,85.00,Comm&Mgmt,No,95.0,IOT,69.06,Placed,393000.0
+23,F,69.80,Others,60.80,Others,Science,72.23,Sci&Tech,No,55.53,CSE(DS),68.81,Placed,360000.0
+24,F,77.40,Others,60.00,Others,Science,64.74,Sci&Tech,Yes,92.0,CSE(CS),63.62,Placed,300000.0
+25,M,76.50,Others,97.70,Others,Science,78.86,Sci&Tech,No,97.4,CSE(AIML),74.01,Placed,360000.0
+26,F,52.58,Others,54.60,Central,Commerce,50.20,Comm&Mgmt,Yes,76.0,CSE,65.33,Not Placed,
+27,M,71.00,Others,79.00,Others,Commerce,66.00,Comm&Mgmt,Yes,94.0,AIDS,57.55,Placed,240000.0
+28,M,63.00,Others,67.00,Others,Commerce,66.00,Comm&Mgmt,No,68.0,IOT,57.69,Placed,265000.0
+29,M,76.76,Others,76.50,Others,Commerce,67.50,Comm&Mgmt,Yes,73.35,CSE(DS),64.15,Placed,250000.0
+30,M,62.00,Central,67.00,Central,Commerce,58.00,Comm&Mgmt,No,77.0,CSE(CS),51.29,Not Placed,
+31,F,64.00,Central,70.20,Central,Commerce,61.00,Comm&Mgmt,No,50.0,CSE(AIML),59.81,Not Placed,
+32,F,67.00,Central,53.00,Central,Science,65.00,Sci&Tech,No,64.0,CSE,58.32,Not Placed,
+33,F,61.00,Central,81.00,Central,Commerce,66.40,Comm&Mgmt,No,50.89,AIDS,62.21,Placed,278000.0
+34,F,87.00,Others,65.00,Others,Science,81.00,Comm&Mgmt,Yes,75.0,IOT,72.29,Placed,260000.0
+35,F,62.00,Others,51.00,Others,Science,52.00,Others,No,68.44,CSE(DS),62.77,Not Placed,
+36,M,69.00,Central,78.00,Central,Commerce,72.00,Comm&Mgmt,No,71.0,CSE(CS),62.74,Placed,300000.0
+37,M,51.00,Central,44.00,Central,Commerce,57.00,Comm&Mgmt,No,54.0,CSE(AIML),53.15,Not Placed,
+38,M,79.00,Central,76.00,Central,Science,65.60,Sci&Tech,No,58.0,CSE,55.47,Placed,320000.0
+39,F,73.00,Others,58.00,Others,Science,66.00,Comm&Mgmt,No,53.7,AIDS,56.86,Placed,240000.0
+40,F,81.00,Others,68.00,Others,Science,64.00,Sci&Tech,No,93.0,IOT,62.56,Placed,411000.0

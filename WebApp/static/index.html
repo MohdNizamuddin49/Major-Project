@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Placement Predictor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-container"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <main class="container">
+        <header>
+            <h1>Campus Placement Predictor</h1>
+            <p>Predict placement status and salary using advanced machine learning.</p>
+        </header>
+
+        <div class="app-layout">
+            <section class="form-section">
+                <form id="placementForm">
+                    <div class="form-grid">
+
+                        <!-- Personal Info -->
+                        <div class="form-group">
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender" required>
+                                <option value="" disabled selected>Select Gender</option>
+                                <option value="M">Male (M)</option>
+                                <option value="F">Female (F)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="workex">Work Experience</label>
+                            <select id="workex" name="workex" required>
+                                <option value="" disabled selected>Select Work Experience</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                            </select>
+                        </div>
+
+                        <!-- 10th Marks -->
+                        <div class="form-group">
+                            <label for="ssc_p">10th Percentage</label>
+                            <input type="number" step="0.01" min="0" max="100" id="ssc_p" name="ssc_p"
+                                placeholder="e.g. 75.00" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ssc_b">10th Board</label>
+                            <select id="ssc_b" name="ssc_b" required>
+                                <option value="" disabled selected>Select Board</option>
+                                <option value="Central">Central</option>
+                                <option value="State">State</option>
+                                <option value="Others">Others</option>
+                            </select>
+                        </div>
+
+                        <!-- 12th Marks -->
+                        <div class="form-group">
+                            <label for="hsc_p">12th Percentage</label>
+                            <input type="number" step="0.01" min="0" max="100" id="hsc_p" name="hsc_p"
+                                placeholder="e.g. 70.00" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="hsc_b">12th Board</label>
+                            <select id="hsc_b" name="hsc_b" required>
+                                <option value="" disabled selected>Select Board</option>
+                                <option value="Central">Central</option>
+                                <option value="State">State</option>
+                                <option value="Others">Others</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="hsc_s">12th Stream</label>
+                            <select id="hsc_s" name="hsc_s" required>
+                                <option value="" disabled selected>Select Stream</option>
+                                <option value="Science">Science</option>
+                                <option value="Commerce">Commerce</option>
+                                <option value="Arts">Arts</option>
+                            </select>
+                        </div>
+                        <div class="empty-cell"></div> <!-- spacer -->
+
+                        <!-- Degree -->
+                        <div class="form-group">
+                            <label for="degree_p">B-Tech %</label>
+                            <input type="number" step="0.01" min="0" max="100" id="degree_p" name="degree_p"
+                                placeholder="e.g. 72.00" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="degree_t">Degree Type</label>
+                            <select id="degree_t" name="degree_t" required>
+                                <option value="" disabled selected>Select Program</option>
+                                <option value="Sci&Tech">Science & Technology</option>
+                                <option value="Comm&Mgmt">Commerce & Management</option>
+                                <option value="Others">Others</option>
+                            </select>
+                        </div>
+
+                        <!-- B-Tech Specialisation -->
+                        <div class="form-group full-width">
+                            <label for="specialisation">B-Tech Specialisation</label>
+                            <select id="specialisation" name="specialisation" required>
+                                <option value="" disabled selected>Select Specialisation</option>
+                                <option value="CSE">CSE</option>
+                                <option value="CSE(AIML)">CSE(AIML)</option>
+                                <option value="CSE(DS)">CSE(DS)</option>
+                                <option value="CSE(CS)">CSE(CS)</option>
+                                <option value="AIDS">AIDS</option>
+                                <option value="IOT">IOT</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="primary-btn">
+                        <span>Predict Placement</span>
+                    </button>
+                    <div class="error-msg" id="errorMsg"></div>
+                </form>
+            </section>
+
+            <section class="result-section">
+                <div class="glass-panel" id="resultPanel">
+                    <div class="initial-msg">
+                        <div class="icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.795 0-5.482-.205-8.035-.587-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
+                            </svg>
+                        </div>
+                        <h3>Ready for Validation</h3>
+                        <p>Fill out the profile on the left to analyze the candidate's chances.</p>
+                    </div>
+
+                    <div class="loading-state hidden" id="loadingState">
+                        <div class="spinner"></div>
+                        <p>Analyzing Candidate Profile...</p>
+                    </div>
+
+                    <div class="prediction-results hidden" id="predictionResults">
+                        <h2 class="status-title" id="statusTitle">Placed!</h2>
+
+                        <div class="prob-container">
+                            <span class="prob-label">Placement Probability</span>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" id="probFill"></div>
+                            </div>
+                            <span class="prob-value" id="probValue">85%</span>
+                        </div>
+
+                        <div class="salary-container" id="salaryContainer">
+                            <p class="salary-label">Predicted Salary</p>
+                            <p class="salary-val" id="salaryValue">₹ 350,000</p>
+                        </div>
+
+                        <div class="suggestion-container" id="suggestionContainer" style="display: none; margin-top: 1.5rem; padding: 1rem; border-radius: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                            <p class="suggestion-label" id="suggestionLabel" style="font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #a0aec0; margin-bottom: 0.5rem;"></p>
+                            <p class="suggestion-val" id="suggestionValue" style="font-size: 0.95rem; line-height: 1.5; color: #e2e8f0;"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
